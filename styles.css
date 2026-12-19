@@ -1884,3 +1884,59 @@
 @media (max-width: 600px) {
   .credential-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ===================================
+   Thia-W Cyber Resilience Insights
+=================================== */
+.blog-page .blog-heading h1 {
+  color: #7E4856;
+  font-size: clamp(1.85rem, 3vw, 2.6rem);
+  line-height: 1.2;
+}
+.blog-page .blog-heading .insights-tagline {
+  color: #89622e;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.blog-page .insights-divider {
+  border-top: 1px solid var(--gold);
+  margin: 20px 0;
+}
+.blog-page .insights-introduction p {
+  margin: 0 0 16px;
+  color: #444;
+}
+.article-page .insights-masthead {
+  color: #f4d89a;
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin: 0 0 22px;
+}
+.article-page .insights-masthead a {
+  color: inherit;
+  text-decoration: none;
+}
+.article-page .insights-masthead a:hover {
+  text-decoration: underline;
+}
+.article-page .insights-author {
+  background: #FAF6F0;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  padding: clamp(18px, 4vw, 30px);
+  margin: 0 0 28px;
+}
+.article-page .insights-author h2 {
+  margin: 0 0 16px;
+  color: #7E4856;
+  font-size: 1.4rem;
+}
+.article-page .insights-author .insights-signature {
+  border-top: 1px solid var(--gold);
+  padding-top: 16px;
+  margin-top: 20px;
+  color: #89622e;
+  font-weight: 600;
+}
