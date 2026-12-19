@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Cynthia Wilkinson examines cumulative personal data exposure, corporate accountability and the changing threat landscape in Australia." name="description"/>
+<title>Australia Under Cyberattack: Part 1 — The Elephant in the Room: Who Protects the People? | Thia-W Computing Solutions</title>
+<link href="https://thiaw.com.au/australia-under-cyberattack-part-1.html" rel="canonical"/>
+<link href="styles.css" rel="stylesheet"/>
+<style>
+
+    /* ARTICLE PAGE ONLY */
+
+    .article-page .hero {
+      min-height: 0;
+      height: auto;
+      padding-bottom: 0;
+      margin-bottom: 0;
+    }
+
+    .article-page .hero-service-strip {
+      margin-bottom: 0;
+    }
+
+    .article-page main {
+      margin-top: 0;
+      padding-top: 0;
+    }
+
+    /* ARTICLE HEADER */
+
+    .article-page .article-header {
+      background-color: #7E4856;
+      color: #ffffff;
+      padding: 65px 30px 70px;
+      text-align: center;
+    }
+
+    .article-page .article-header-inner {
+      max-width: 950px;
+      margin: 0 auto;
+    }
+
+    .article-page .article-category {
+      margin: 0 0 15px;
+      color: #e3ad73;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+    }
+
+    .article-page .article-header h1 {
+      max-width: 900px;
+      margin: 0 auto 22px;
+      color: #ffffff;
+      font-size: 3rem;
+      line-height: 1.2;
+    }
+
+    .article-page .article-byline {
+      margin: 0;
+      color: #f5eeee;
+      font-size: 0.95rem;
+    }
+
+    /* ARTICLE BODY */
+
+    .article-page .article-container {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 70px 30px 80px;
+    }
+
+    .article-page .article-content {
+      color: #3f3f3f;
+      font-size: 1.08rem;
+      line-height: 1.85;
+    }
+
+    .article-page .article-content p {
+      margin: 0 0 24px;
+    }
+
+    .article-page .article-content h2 {
+      color: #7E4856;
+      font-size: 1.65rem;
+      line-height: 1.35;
+      margin: 46px 0 20px;
+    }
+
+    .article-page .article-content h3 {
+      color: #7E4856;
+      font-size: 1.2rem;
+      margin: 28px 0 14px;
+    }
+
+    .article-page .article-content ul,
+    .article-page .article-content ol {
+      margin: 0 0 28px;
+      padding-left: 28px;
+    }
+
+    .article-page .article-content li {
+      margin-bottom: 12px;
+    }
+
+    .article-page .article-content a {
+      color: #7E4856;
+    }
+
+    /* HIGHLIGHTED STATEMENT */
+
+    .article-page .article-highlight {
+      margin: 36px 0;
+      padding: 26px 30px;
+      background-color: #FAF6F0;
+      border-left: 5px solid #e3ad73;
+      color: #7E4856;
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    /* TRANSITION MILESTONES */
+
+    .article-page .milestone {
+      margin-bottom: 15px;
+      padding: 20px 24px;
+      background-color: #FAF6F0;
+      border-left: 3px solid #e3ad73;
+    }
+
+    .article-page .milestone strong {
+      color: #7E4856;
+    }
+
+    /* VIDEO */
+
+    .article-page .article-video {
+      margin: 45px 0;
+    }
+
+    .article-page .article-video h2 {
+      margin-bottom: 15px;
+    }
+
+    .article-page .video-placeholder {
+      padding: 28px;
+      background: #FAF6F0;
+      border: 1px solid #eadfd8;
+      border-radius: 8px;
+    }
+
+    .article-page .video-placeholder p {
+      margin-bottom: 0;
+    }
+
+    /* CLOSING */
+
+    .article-page .article-closing {
+      margin-top: 45px;
+      padding-top: 30px;
+      border-top: 1px solid #dcc8bc;
+      color: #7E4856;
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.6;
+    }
+
+    /* REFERENCES */
+
+    .article-page .article-references {
+      margin-top: 45px;
+      padding-top: 20px;
+      border-top: 1px solid #eadfd8;
+    }
+
+    .article-page .article-references li {
+      font-size: 0.95rem;
+      overflow-wrap: anywhere;
+    }
+
+    /* ARTICLE FOOTER */
+
+    .article-page .article-footer {
+      margin-top: 55px;
+      padding-top: 30px;
+      border-top: 1px solid #eadfd8;
+    }
+
+    .article-page .article-footer p {
+      color: #666666;
+      font-size: 0.95rem;
+    }
+
+    .article-page .back-to-blog {
+      display: inline-block;
+      color: #7E4856;
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 2px solid #e3ad73;
+      padding-bottom: 3px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 700px) {
+
+      .article-page .article-header {
+        padding: 50px 22px 55px;
+      }
+
+      .article-page .article-header h1 {
+        font-size: 2.2rem;
+      }
+
+      .article-page .article-container {
+        padding: 50px 22px 65px;
+      }
+
+      .article-page .article-content {
+        font-size: 1rem;
+      }
+
+      .article-page .article-content h2 {
+        font-size: 1.4rem;
+      }
+
+      .article-page .article-highlight {
+        padding: 22px;
+        font-size: 1.15rem;
+      }
+
+    }
+
+  
+.article-page .article-subtitle {color:#fff;font-size:clamp(1.25rem,2.5vw,1.85rem);font-weight:600;line-height:1.35;margin:0 auto 22px;max-width:850px;}
+</style>
+<!-- Open Graph metadata for social sharing -->
+<meta content="article" property="og:type"/>
+<meta content="Australia Under Cyberattack: Part 1 — The Elephant in the Room: Who Protects the People?" property="og:title"/>
+<meta content="Cynthia Wilkinson examines cumulative personal data exposure, corporate accountability and the changing threat landscape in Australia." property="og:description"/>
+<meta content="https://thiaw.com.au/australia-under-cyberattack-part-1.html" property="og:url"/>
+<meta content="Thia-W Computing Solutions" property="og:site_name"/>
+<meta content="https://img.youtube.com/vi/VigpruuhO8U/hqdefault.jpg" property="og:image"/>
+<meta content="Australia Under Cyberattack documentary thumbnail" property="og:image:alt"/>
+<!-- Additional metadata for social platforms -->
+<meta content="summary_large_image" name="twitter:card"/>
+<!-- Article structured data for search engines -->
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Australia Under Cyberattack: Part 1 \u2014 The Elephant in the Room: Who Protects the People?",
+  "image": "https://img.youtube.com/vi/VigpruuhO8U/hqdefault.jpg",
+  "description": "Cynthia Wilkinson examines cumulative personal data exposure, corporate accountability and the changing threat landscape in Australia.",
+  "author": {
+    "@type": "Person",
+    "name": "Cynthia Wilkinson",
+    "url": "https://thiaw.com.au/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Thia-W Computing Solutions",
+    "url": "https://thiaw.com.au/"
+  },
+  "datePublished": "2026-12-20",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://thiaw.com.au/australia-under-cyberattack-part-1.html"
+  },
+  "url": "https://thiaw.com.au/australia-under-cyberattack-part-1.html",
+  "inLanguage": "en-AU"
+}</script>
+</head>
+<body class="article-page">
+<!-- THIA-W HEADER -->
+<header class="hero">
+<nav class="nav">
+<div class="nav-brand-block">
+<a class="brand brand-logo" href="index.html">
+<img alt="Thia-W Computing Solutions" src="images/thiaw-logo-reversed-white-medium.png"/>
+</a>
+<div class="nav-links">
+<a href="services.html">Services</a>
+<a href="cyber-resilience-toolkit-suite.html">Toolkits</a>
+<a href="about.html">About</a>
+<a href="index.html#youtube">YouTube Channel</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="blog.html">Insights</a>
+<a href="index.html#contact">Contact</a>
+</div>
+</div>
+</nav>
+<div class="hero-service-strip">
+      Cyber Resilience • Cybersecurity • Technology Delivery • Governance
+    </div>
+</header>
+<main>
+<!-- ARTICLE HEADER -->
+<section class="article-header">
+<div class="article-header-inner">
+<p class="insights-masthead"><a href="blog.html">Thia-W Cyber Resilience Insights</a></p>
+<p class="article-category">Cyber Resilience · Governance · Thought Leadership</p>
+<h1>Australia Under Cyberattack</h1>
+<p class="article-subtitle">Part 1 — The Elephant in the Room: Who Protects the People?</p><p class="article-byline">By Cynthia Wilkinson (MAICD, PMP, MCyberSec)<br/>Founder &amp; Director, Thia-W Computing Solutions<br/><time datetime="2026-12-20">20 December 2026</time></p>
+</div>
+</section>
+<!-- ARTICLE CONTENT -->
+<article class="article-container">
+<div class="article-content"><p>While preparing my documentary on Australia's recent cyber incidents, I received an email from David Jones informing me of a cybersecurity incident involving Yotpo, its third-party provider of product ratings and reviews.</p>
+<p>The notification explained that information held by Yotpo included customer names, email addresses and details of products purchased.</p>
+<p>A few days later, another email arrived, this time from Kmart, concerning the same incident. Other retailers, including Bonds, Kathmandu and Rip Curl, have also reportedly been affected.</p>
+<p>It was a strong reminder that our personal information can reside in systems belonging to organisations with which we have no direct relationship. As consumers, we may have little visibility of where our information is held, who has access to it and how effectively it is protected.</p>
+<h2>An increasingly familiar story</h2>
+<p>The recent wave of cyber incidents in Australia has affected organisations across multiple sectors, including retail, banking, healthcare, government services and technology.</p>
+<p>The incidents involving Woolworths, Australia Post, Bunnings, Monash IVF, Megaport and NAB have brought cybersecurity into the national conversation once again.</p>
+<p>However, these incidents are not necessarily related. Some involve unauthorised access to information, while others involve service disruption. Their causes, objectives and consequences may differ considerably. Nor should we assume that artificial intelligence was involved in every incident simply because AI-enabled offensive capabilities are becoming more sophisticated.</p>
+<p>What is apparent, however, is the extent to which our economy and everyday lives depend on interconnected digital services.</p>
+<p>A disruption to a major organisation can have consequences well beyond its own operations. A small business may be unable to process payments, access essential applications or fulfil customer orders because of an incident occurring elsewhere in its supply chain.</p>
+<p>But there is another consequence that deserves far greater attention.</p>
+<h2>Our personal information is becoming a cumulative security risk</h2>
+<p>We often assess the severity of a data breach by the number of records exposed. Yet this measure tells us relatively little about the long-term risks we face.</p>
+<p>Consider what happens when our personal information is compromised in several unrelated incidents over a period of five years.</p>
+<p>One incident may have exposed our date of birth and residential address. Another may have revealed our telephone number and email address. A subsequent breach may disclose information about our employment, purchasing habits or medical history.</p>
+<p>Each organisation may assess its own incident independently. A criminal, however, is under no obligation to treat those datasets independently.</p>
+<p>Information obtained from different sources can potentially be combined to build a detailed profile of an individual. Artificial intelligence may make the processing, correlation and exploitation of such information considerably more efficient.</p>
+<p>Following a data breach, we are often advised to change our passwords and remain vigilant. While these are sensible precautions, they do not address the underlying problem. We cannot change our date of birth or erase our medical history. Much of the information that identifies us will remain relevant for years, regardless of how frequently we change our passwords.</p>
+<p>This is why we need to reconsider how we assess the impact of data breaches.</p>
+<p>The overlap between compromised datasets is not merely a statistical consideration. It is a security concern in its own right.</p>
+<p>I was among those affected by the Medibank data breach in 2022. Years later, the knowledge that my personal information may remain accessible to criminals has not disappeared.</p>
+<p>Like many Australians, I have become more cautious about answering calls from unfamiliar numbers and responding to emails from unknown senders.</p>
+<p>These are adjustments many of us have made to our everyday lives as a consequence of incidents that occurred within organisations entrusted with our information.</p>
+<p>Not everyone has the technical knowledge, financial resources or support network to manage these risks. We should be particularly concerned about vulnerable members of our community.</p>
+<h2>The elephant in the room</h2>
+<p>Why are organisations with substantial financial resources, sophisticated technology and access to specialist cybersecurity expertise still experiencing significant cyber incidents?</p>
+<p>There is unlikely to be a single explanation.</p>
+<p>Modern technology environments are complex. Organisations must manage legacy infrastructure, cloud services, external suppliers, competing commercial priorities and an evolving threat landscape.</p>
+<p>Experiencing a cyberattack does not, in itself, establish negligence. Even organisations with mature cybersecurity capabilities can be compromised.</p>
+<p>Nevertheless, it is reasonable to question whether our current approaches to cybersecurity governance and risk management are delivering the outcomes we expect.</p>
+<p>Having worked in enterprise environments for many years, I understand the competing pressures organisations face. Decisions about investment, operational efficiency, delivery schedules and risk acceptance are rarely straightforward.</p>
+<p>But when an organisation accepts a cybersecurity risk involving customer information, whose risk is it actually accepting?</p>
+<p>A potential financial loss may fall within an organisation's risk appetite. The consequences of identity theft, exposure of sensitive medical information or years of attempted fraud may be entirely unacceptable to the individual affected.</p>
+<p>That distinction deserves greater consideration in corporate decision-making.</p>
+<p>Organisations derive considerable value from collecting, analysing and retaining personal information. With that value comes a responsibility to protect the information throughout its lifecycle.</p>
+<h2>Are our assumptions about attackers still valid?</h2>
+<p>Another concern is the changing economics of hacking.</p>
+<p>Automation has long been part of offensive security. What is changing is the potential for artificial intelligence and increasingly autonomous frameworks to reduce the time, effort and expertise required to perform certain activities.</p>
+<p>Developments in autonomous offensive security frameworks, including ARTEX, illustrate the direction in which these capabilities are evolving.</p>
+<p>This has implications for the way organisations assess cybersecurity risks.</p>
+<p>A vulnerability previously considered unlikely to be discovered may become easier to identify. Activities that once required considerable manual effort may become increasingly automated.</p>
+<p>The organisation's technology environment may remain unchanged while the likelihood of exploitation increases.</p>
+<p>Risk assessments must account for changes in attacker capabilities, rather than focusing exclusively on changes within the organisation.</p>
+<p>There is also a need to broaden our understanding of how compromised personal information can be exploited. Phishing and social engineering remain significant threats, but identity misuse does not always require direct interaction with the victim.</p>
+<p>We must consider whether our identity verification processes and security controls remain effective when attackers already possess substantial information about the people they are attempting to impersonate.</p>
+<h2>Recovery for whom?</h2>
+<p>I am encouraged by the attention being given to incident response, business continuity and disaster recovery. These are essential organisational capabilities.</p>
+<p>However, restoring systems and resuming business operations should not be regarded as the complete measure of recovery when personal information has been compromised.</p>
+<p>For an affected individual, the incident may have consequences long after the organisation has returned to normal operations.</p>
+<p class="article-highlight">Corporate recovery is not the same as human recovery.</p>
+<p>This is the underlying issue I believe Australia needs to address as we reconsider our approach to cybersecurity and cyber resilience.</p>
+<p>We cannot retrieve every piece of personal information that has already been stolen. We can, however, reconsider how much information we collect, how we protect it, how we verify identities and how we assist those whose information has been compromised.</p>
+<p>Yesterday's security may not be sufficient to defend against today's attackers.</p>
+<p>In Part 2 of this series, I will examine eleven areas in which organisations can strengthen their cybersecurity and cyber resilience, drawing on security engineering, governance and operational preparedness.</p>
+<section class="article-video"><h2>Watch the documentary</h2><p>Australia Under Cyberattack: Rethinking Cybersecurity and Cyber Resilience</p><div class="video-embed"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/VigpruuhO8U" title="Australia Under Cyberattack documentary"></iframe></div><p><a href="https://youtu.be/VigpruuhO8U">Watch on YouTube</a></p></section>
+<section class="article-references"><h2>References and further reading</h2><ul><li>David Jones and Kmart — customer cybersecurity notifications, December 2026 (personal correspondence).</li><li><a href="https://www.oaic.gov.au/privacy/australian-privacy-principles">OAIC — Australian Privacy Principles</a></li><li><a href="https://doi.org/10.6028/NIST.CSWP.29">NIST — Cybersecurity Framework 2.0</a></li><li><a href="https://www.cyber.gov.au/">Australian Signals Directorate — Australian Cyber Security Centre</a></li></ul></section>
+<div class="article-footer"><section class="insights-author"><h2>About the Author</h2><p>Cynthia Wilkinson (MAICD, PMP, MCyberSec) is the Founder and Director of Thia-W Computing Solutions. With extensive enterprise technology and project management experience and a Master of Cyber Security specialising in Security Engineering from UNSW, her work focuses on cybersecurity governance, risk management, security-by-design and cyber resilience.</p><p>Through Thia-W Computing Solutions, she advocates a proactive, human-centred approach to cybersecurity.</p><p class="insights-signature">THIA-W COMPUTING SOLUTIONS<br/>Anticipate emerging threats. Strengthen cyber defences. Build lasting resilience.<br/><a href="https://thiaw.com.au/">thiaw.com.au</a></p></section><a class="back-to-blog" href="blog.html">← Back to Insights</a></div></div>
+</article>
+<!-- TRUST BANNER -->
+<section class="trust-banner">
+<div class="container">
+<p>
+<a href="connect.html">Conference Visitors</a>
+          |
+          <a href="cyber-resilience-toolkit-suite.html">
+            Cyber Resilience Toolkits
+          </a>
+          |
+          <a href="index.html#contact">Contact</a>
+</p>
+<p>
+          Master of Cyber Security (UNSW) •
+          ISO/IEC 27001 Lead Implementer •
+          Technology and Cybersecurity Leader
+        </p>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer>
+<p>
+      © Copyright 2026 Thia-W Computing Solutions.
+      All rights reserved.
+      Cybersecurity | Technology Delivery | Operational Resilience.
+    </p>
+</footer>
+</body>
+</html>
