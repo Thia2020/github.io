@@ -1940,3 +1940,76 @@
   color: #89622e;
   font-weight: 600;
 }
+
+
+/* ===================================
+   Insights - Social Sharing
+=================================== */
+
+.article-share {
+    margin: 32px 0;
+    padding: 22px;
+    background: #fffaf7;
+    border: 1px solid #ead7cf;
+    border-radius: 8px;
+}
+
+.article-share h3 {
+    color: #7E4856;
+    font-size: 1.15rem;
+    margin: 0 0 10px;
+}
+
+.article-share p {
+    font-size: 0.95rem;
+    margin: 0 0 16px;
+}
+
+.share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.share-buttons button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 15px;
+    border: 1px solid #7E4856;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #7E4856;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.share-buttons button:hover {
+    background: #7E4856;
+    color: #ffffff;
+}
+
+.share-buttons button:focus-visible {
+    outline: 2px solid #7E4856;
+    outline-offset: 3px;
+}
+
+.share-status {
+    font-size: 0.85rem;
+    color: #7E4856;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .article-share {
+        padding: 16px;
+    }
+
+    .share-buttons button {
+        flex: 1 1 120px;
+    }
+}
+
